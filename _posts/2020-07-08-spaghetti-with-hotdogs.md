@@ -3,7 +3,7 @@ date: 2020-07-08
 title: Spaghetti with Hotdogs
 categories:
   - Soups
-featured_image: https://lh3.googleusercontent.com/D-UJ7CpTi0QAsPuzey0dOhRsIOZR4SOuBn3TJHkFgwOuo5uLspkSfWG00sI1F8xgN_QdPJgi3xOrCcVZqgMBsx9j_OfHR8pSp0hJEv7HFsn6ACaXIgBricTKP_xizoLHcUL9VMLq6Qg=w2400
+image: https://lh3.googleusercontent.com/D-UJ7CpTi0QAsPuzey0dOhRsIOZR4SOuBn3TJHkFgwOuo5uLspkSfWG00sI1F8xgN_QdPJgi3xOrCcVZqgMBsx9j_OfHR8pSp0hJEv7HFsn6ACaXIgBricTKP_xizoLHcUL9VMLq6Qg=w2400
 recipe:
   servings: 1
   prep: 7 minutes

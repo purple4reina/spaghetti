@@ -3,7 +3,7 @@ date: 2020-12-01
 title: Spaghetti with Chili Sauce
 categories:
   - Soups
-featured_image: https://lh3.googleusercontent.com/3j4VHbBAA_ysqIgk1Q3s0CXuGoSZOVUAnGtUudFQGSVNy9sEnO_sLUGm72mBJKhBOsowhTrKSEH_x8GyyVlqaUKBj68QEhOoPc2ZZbvZi1dAP5BiH4ID9BnWUe5YN-AJ9qOgE9gYb4Y=w2400
+image: https://lh3.googleusercontent.com/3j4VHbBAA_ysqIgk1Q3s0CXuGoSZOVUAnGtUudFQGSVNy9sEnO_sLUGm72mBJKhBOsowhTrKSEH_x8GyyVlqaUKBj68QEhOoPc2ZZbvZi1dAP5BiH4ID9BnWUe5YN-AJ9qOgE9gYb4Y=w2400
 recipe:
   servings: 1
   prep: 1 minute

@@ -3,7 +3,7 @@ date: 2021-05-23
 title: Spaghetti Pancake
 categories:
   - Breakfast
-featured_image: https://lh3.googleusercontent.com/4lLso3P_8sfwWl6uC5JyOL5VP4nvlCV3l_OQBaWylMDwa_aeenEYqtVfsgQdW70wm7UWCPPUmJ3nMJtlcfJtCyHGDhzFgzf5cwLY2H2x8kvxLsIUstE8wTu7VESnCAXdiYY9bGi7_rE=w2400
+image: https://lh3.googleusercontent.com/4lLso3P_8sfwWl6uC5JyOL5VP4nvlCV3l_OQBaWylMDwa_aeenEYqtVfsgQdW70wm7UWCPPUmJ3nMJtlcfJtCyHGDhzFgzf5cwLY2H2x8kvxLsIUstE8wTu7VESnCAXdiYY9bGi7_rE=w2400
 recipe:
   servings: 1 pancake
   prep: 5 minutes

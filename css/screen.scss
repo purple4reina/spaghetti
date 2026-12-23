@@ -1,12 +1,395 @@
 ---
 ---
-@import "variables";
-@import "elements";
-@import "layout";
-@import "blog";
-@import "forms";
-@import "navigation";
-@import "sidebar";
-@import "recipes";
-@import "cloudcannon";
-@import "pinterest";
+$desktop: "(min-width: 900px)";
+$light-grey: #999;
+
+html , body {
+	padding: 0;
+	margin: 0;
+	line-height: 1.8em;
+}
+
+body {
+	font-family: 'Fira Sans', sans-serif;
+	color: #222;
+	-webkit-font-smoothing: antialiased;
+}
+
+h1 {
+	font-size: 1.8em;
+	margin: 0;
+	padding: 0;
+	line-height: 1.3em;
+}
+
+h2 {
+	font-size: 1.4em;
+}
+
+time {
+	color: $light-grey;
+}
+
+header {
+	text-align: center;
+	padding: 80px 0 60px 0;
+}
+
+img {
+	max-width: 100%;
+}
+
+ol li + li {
+	margin: 20px 0 0 0;
+}
+
+footer {
+	color: $light-grey;
+	text-align: center;
+	padding: 20px 0;
+	font-size: .8em;
+}
+
+hr {
+	 border: 0;
+	 border-top: 1px solid #eee;
+}
+
+a {
+	text-decoration: none;
+	color: #007eff;
+}
+
+.container {
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+.main-content {
+	@media #{$desktop} {
+		display: flex;
+	}
+	padding: 0 30px 50px 30px;
+}
+
+.content {
+	@media #{$desktop} {
+		flex: 1;
+	}
+}
+
+.post {
+	h1 a {
+		color: #000;
+		text-decoration: none;
+
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+	time {
+		padding: 0 0 20px 0;
+		display: block;
+	}
+
+	.recipe-overview {
+		padding: 0;
+		margin: 0;
+
+		svg {
+			position: relative;
+			top: 6px;
+		}
+
+		span {
+			margin: 0 18px 0 3px;
+		}
+
+		li {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+
+			@media #{$desktop} {
+				display: inline-block;
+			}
+		}
+	}
+
+	.recipe-contents {
+		@media #{$desktop} {
+			display: flex;
+		}
+
+		ul {
+			padding: 0;
+			li {
+				list-style-type: none;
+				&:before {
+					content: '\00bb';
+					color: #ff4e4e;
+					padding-right: 0.5em;
+				}
+			}
+		}
+
+		ol {
+			padding: 0;
+			li{
+				counter-increment: step-counter;
+				list-style-type: none;
+				position: relative;
+				margin-left: 34px;
+
+				&:before {
+					content: counter(step-counter);
+					margin-right: 0px;
+					background-color: #ff4e4e;
+					color: white;
+					font-size: .7em;
+					position: absolute;
+					left: -34px;
+					top: -2px;
+					width: 25px;
+					text-align: center;
+				}
+			}
+		}
+		.ingredients {
+			width: 250px;
+			padding: 0 43px 0 0;
+		}
+
+		.directions {
+			@media #{$desktop} {
+				flex: 1;
+			}
+		}
+	}
+}
+
+.post + .post {
+	margin: 65px 0 50px 0;
+}
+
+.sharing {
+	margin: 50px 0 0 0;
+	text-align: center;
+	font-size: 0;
+
+	a {
+		text-decoration: none;
+		text-align: center;
+		position: relative;
+		width: 56px;
+		display: inline-block;
+		height: 44px;
+		line-height: 0;
+		padding: 0;
+		margin: 0;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+
+		&:hover {
+			&:before {
+				width: 100%;
+				height: 100%;
+				position: absolute;
+				top: 0;
+				left: 0;
+				background: rgba(0, 0, 0, .25);
+				content: "";
+			}
+		}
+
+		svg {
+			fill: #fff;
+		}
+
+		&.email {
+			background-color: #ff9d09;
+		}
+
+		&.facebook {
+			background-color: #3b5998;
+		}
+
+		&.twitter {
+			background-color: #55acee;
+		}
+
+		&.instagram {
+			background-color: #f167f5;
+		}
+
+		&.pinterest {
+			background-color: #C92228;
+		}
+	}
+}
+
+.button {
+	background: #fff;
+	cursor: pointer;
+	border: 1px solid #000;
+	color: #000;
+	text-decoration: none;
+	padding: 5px 10px;
+	display: inline-flex;
+	align-items: flex-end;
+	margin: 0;
+	font-size: .8em;
+
+	&:hover {
+		background: #000;
+		color: #fff;
+	}
+}
+
+nav {
+	position: fixed;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	background: rgba(255, 255, 255, .9);
+	z-index: 999;
+
+	a {
+		display: inline-block;
+		text-decoration: none;
+		padding: 20px 15px;
+		color: #444;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+		font-size: .9em;
+
+		&.active {
+			color: #888;
+		}
+
+		&:hover {
+			color: #000;
+		}
+	}
+}
+
+// As the page scrolls, the logo shrinks into the nav, to the left of the links.
+// Browsers without scroll-driven animations let it scroll away as usual.
+@supports (animation-timeline: scroll()) {
+	header a {
+		display: block;
+		height: 190px;
+	}
+
+	header img {
+		position: fixed;
+		top: 80px;
+		left: calc(50% - 90px);
+		z-index: 1000;
+		animation: shrink-logo linear both;
+		animation-timeline: scroll();
+		animation-range: 0 136px;
+	}
+}
+
+@keyframes shrink-logo {
+	to {
+		transform: translate(-145px, -136px) scale(.27);
+	}
+}
+
+.sidebar {
+	width: 250px;
+	padding: 70px 0 0 0;
+	margin: 0 auto;
+
+	@media #{$desktop} {
+		margin: 0;
+		padding: 0 0 0 70px;
+		// Stay in view, just below the fixed nav
+		position: sticky;
+		top: 72px;
+		align-self: flex-start;
+	}
+
+	.author {
+		text-align: center;
+		p {
+			padding: 0;
+			margin: 0;
+		}
+		img {
+			width: 200px;
+			border-radius: 200px;
+			margin: 0 0 10px 0;
+		}
+	}
+
+	.social-icons {
+		display: flex;
+		justify-content: center;
+		margin: 10px 0 0 0;
+		a {
+			padding: 3px;
+			text-decoration: none;
+
+			&:hover svg {
+				fill: #000;
+			}
+		}
+
+		svg {
+			width: 25px;
+			height: 25px;
+			fill: $light-grey;
+		}
+	}
+}
+
+.sidebar.push {
+	@media #{$desktop} {
+		padding-top: 72px;
+		top: 0;
+	}
+}
+
+.recipes {
+	display: flex;
+	flex-wrap: wrap;
+	.recipe {
+		flex: 1 0 300px;
+		height: 200px;
+		display: inline-block;
+		background-position: center;
+		background-size: cover;
+		margin: 5px 7px;
+
+		a {
+			width: 100%;
+			height: 100%;
+			display: block;
+			background: rgba(0, 0, 0, .2);
+			color: #fff;
+			text-decoration: none;
+			text-align: center;
+			vertical-align: text-bottom;
+			position: relative;
+			transition: all 0.2s ease;
+			font-size: 1.1em;
+			font-weight: 700;
+
+			span {
+				position: absolute;
+				bottom: 5px;
+				width: 100%;
+				left: 0;
+				text-shadow: 1px 1px 1px #000;
+			}
+
+			&:hover {
+				background: none;
+			}
+		}
+	}
+}

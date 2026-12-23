@@ -3,7 +3,7 @@ date: 2020-11-14
 title: Cacio e Pepe
 categories:
   - Soups
-featured_image: https://lh3.googleusercontent.com/FRf08DB-Fq-ejTeK-p0Mmnrh-Rnm-wwHs67FQP1fRmE2oM_UtqB1xGxFfR4uecJBU4ci4gFMJZ5CqFRaJWogQU8Pa-CUAeIlumUVTIYNSWiepSLP9lVC3LVp_BAlvygbZYTxwW0rf_k=w2400
+image: https://lh3.googleusercontent.com/FRf08DB-Fq-ejTeK-p0Mmnrh-Rnm-wwHs67FQP1fRmE2oM_UtqB1xGxFfR4uecJBU4ci4gFMJZ5CqFRaJWogQU8Pa-CUAeIlumUVTIYNSWiepSLP9lVC3LVp_BAlvygbZYTxwW0rf_k=w2400
 recipe:
   servings: 2
   prep: 5 minutes

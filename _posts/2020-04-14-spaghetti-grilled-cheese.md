@@ -3,7 +3,7 @@ date: 2020-04-14
 title: Spaghetti Grilled Cheese
 categories:
   - Sandwiches
-featured_image: https://lh3.googleusercontent.com/jUU3aMVK36Q7YdWrViOWjLq30z7DcbtOJrPxtvnjYNQmNp0HZ-7UpkW8xeJfyNAfj61VQ1ILf1cjn9mUpEJrYvpMI16djhBMoSxziMGi5TT9A2s5OFK08hy9LM7dAW5Pivuy3nwSPfs=w2400
+image: https://lh3.googleusercontent.com/jUU3aMVK36Q7YdWrViOWjLq30z7DcbtOJrPxtvnjYNQmNp0HZ-7UpkW8xeJfyNAfj61VQ1ILf1cjn9mUpEJrYvpMI16djhBMoSxziMGi5TT9A2s5OFK08hy9LM7dAW5Pivuy3nwSPfs=w2400
 recipe:
   servings: 1 sandwich
   prep: 5 minutes

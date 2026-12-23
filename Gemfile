@@ -1,11 +1,16 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem 'jekyll', '3.9.0'
+# Apply the Ruby 3.2+/4.0 compatibility shim before anything loads. The
+# github-pages stack runs Jekyll in safe mode (no custom _plugins/), so this
+# must be injected at the process level via the Gemfile. No-op on older Ruby.
+require_relative "_compat/ruby34_compat"
 
-group :jekyll_plugins do
-  gem 'jekyll-feed', '0.15.1'
-  gem 'jekyll-paginate', '1.1.0'
-  gem 'jekyll-seo-tag', '2.7.1'
-  gem 'jekyll-sitemap', '1.4.0'
-  gem "github-pages", "~> 213"
-end
+gem "github-pages", group: :jekyll_plugins
+
+# Gems removed from Ruby's default set in 3.4+/4.0 that the pinned
+# jekyll 3.9 (via github-pages) still requires at runtime.
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "webrick" # removed from Ruby's stdlib in 3.0; needed by `jekyll serve`

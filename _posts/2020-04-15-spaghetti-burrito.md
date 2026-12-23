@@ -3,7 +3,7 @@ date: 2020-04-15
 title: Spaghetti Burrito
 categories:
   - Wraps
-featured_image: https://lh3.googleusercontent.com/L3MAPzaV61syuQs0eoCYCOu96-a1f_iHIBI4SLKjecpZPeKlWicJxRhigVoIp0TWFnZRxFZ-tdzG5OP3OrhmBeDVZphRX962veRJ-DR5ePvSFIf91ausoACuLZFvfTzhAv4MWUM8fn0=w2400
+image: https://lh3.googleusercontent.com/L3MAPzaV61syuQs0eoCYCOu96-a1f_iHIBI4SLKjecpZPeKlWicJxRhigVoIp0TWFnZRxFZ-tdzG5OP3OrhmBeDVZphRX962veRJ-DR5ePvSFIf91ausoACuLZFvfTzhAv4MWUM8fn0=w2400
 recipe:
   servings: 1 burrito
   prep: 5 minutes

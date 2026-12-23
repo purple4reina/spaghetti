@@ -3,7 +3,7 @@ date: 2020-04-16
 title: Spaghetti with Beans
 categories:
   - Soups
-featured_image: https://lh3.googleusercontent.com/yTdYyJddDGGSyCoxoIqV91ZRfxvi_x0xqh19Cc2E7t827Mf-915xnQGrg1ayPAgTsOoaXRvCIwKgFINxkNGhInJ2c4ZfyHR3CG-o3IXPkr8JxmU8V_YFRKFEFsgTZIounQqqlNMcLic=w2400
+image: https://lh3.googleusercontent.com/yTdYyJddDGGSyCoxoIqV91ZRfxvi_x0xqh19Cc2E7t827Mf-915xnQGrg1ayPAgTsOoaXRvCIwKgFINxkNGhInJ2c4ZfyHR3CG-o3IXPkr8JxmU8V_YFRKFEFsgTZIounQqqlNMcLic=w2400
 recipe:
   servings: 2-4
   prep: 2 minutes

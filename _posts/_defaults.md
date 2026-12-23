@@ -3,7 +3,7 @@ date: YYYY-MM-DD
 title: 
 categories:
   - 
-featured_image: 
+image: 
 recipe:
   servings: 
   prep: 
