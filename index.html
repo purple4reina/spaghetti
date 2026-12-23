@@ -2,11 +2,11 @@
 title: Home
 ---
 <section class="posts">
-	{% for post in site.posts %}
+	{% for post in site.posts reversed %}
 		<article class="post">
 			{% include post-heading.html post=post %}
 			<div class="image">
-				<a href="{{ site.baseurl }}{{ post.url }}"><img src="{{ post.image }}" alt="{{ post.title }}"></a>
+				<a href="{{ site.baseurl }}{{ post.url }}"><img src="{{ post.image | relative_url }}" alt="{{ post.title }}"></a>
 			</div>
 
 			{{ post.excerpt }}
@@ -14,4 +14,10 @@ title: Home
 			<p><a class="button" href="{{ site.baseurl }}{{ post.url }}">Read more</a></p>
 		</article>
 	{% endfor %}
+
+	<article class="post">
+		<h1>Spaghetti Waffles</h1>
+		<time>Coming soon</time>
+		<p>The plan is to stir the spaghetti into the waffle batter and then pour it all into the waffle iron. I'm just waiting on finding a waffle iron that I don't mind destroying.</p>
+	</article>
 </section>

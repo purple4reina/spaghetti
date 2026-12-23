@@ -1,0 +1,37 @@
+---
+date: 2021-02-23
+title: Spaghetti Pot Pie
+categories:
+  - Casseroles
+image: https://lh3.googleusercontent.com/pw/AP1GczP0IHANkWEXfJcoltJOybBhk1o8v1_bqjD6RaRwh1o3o3257GyLQXrT40ChNjpkvlBEaG1KvzmLRRymzV9b1WvYbxQ0Nlekp9Y5ovHptrcNyaCuiYmPXZ9DnbiufH_bHpuNdoK4X7CTLVDugTSaqVWOw7VAwLSScNOJN7i79K_SAhBlU3EpdLU9SKF1xLX6jVV8oQZFAXYeu62WThOH4n_fM02M1Wz1QnkmYdvHbENzzOOcbfco5ww2FgHSzcqlP95zJzBUrf0gRHQ8I_WiJVdICU75okzybNw9bHWFCg9MPW_eKbzntvCAxUmgsp59b6WSejX9hvWWLFSQjAieTOnELqyLWnxL-_z5cX2QdY22t084jzeGlKf6pRbkhScJv2YNPco-mp8iS3TvoyupQx7lu87Bk3FNu2NBFJXfwqIWZqxgzX1pUNQhgwe6fjNYWz12ycKBlsVMgTDvIjEUtlIRzvi7pAHXJcOJWtBja2fix39ofCGgrgdITJ3Z4b-UUXyHepmJItBUvfkHiY9L96zKjxl06IkRZuoq8ixH40DSEMUP03iOBzZFBdzgyc30N3cnxN10DHgbUKmLmfxPaOCkLaXfqLQozsY0aSKlpHc7zHVINGF392SWeJJpnt2QumZByjpGpJ8lJJFiH4ub2-l6u2ELMOYur9r_NRD7hY5iIAdVA5f--y8fKjxcpVyrkoiw4FUfFxi5aa_Whtjkt7qJo8Nh1nBTdDyLscZMSvHr_rUgsDa5GZJ8dzxe9OiFu8O8436CAACtMoImz4f0KIYTlyv6dwMLnrQkgAFuiY1DaxLGB5Am1jRFlodi56cuKalzoBFEWmfbfZKZGOeawTuKVHw-jw06Y6Omg0LmZT2Bpvqz-tk7-WHBbS191U_2_qEvS_5PetWkDs7lKR2fMQIjF-obp2gGqaTFzB69UbWrg_5fhTW_sYCvvo7hy3Km5KwG8E0IgMMXkP6L0fuWL6lb70QKtjsZdQmDaQThIEZn-B4qPCGh-0Kb4obiwZPxaLW2YMha5NcPi_QqeQ=w2400
+recipe:
+  servings: 1 skillet
+  prep: 15 minutes
+  cook: 45 minutes
+  ingredients_markdown: |-
+    * 2 handfuls spaghetti
+    * 1 jar marinara sauce
+    * 1 bag frozen mixed vegetables
+    * 1 can biscuit dough
+    * 2 big handfuls shredded cheese
+  directions_markdown: |-
+    1. Pre heat oven to 375°F.
+    2. Boil water and cook spaghetti as directed. Drain and mix with the marinara
+       sauce.
+    3. Press the spaghetti into the bottom of a cast iron skillet. This is the
+       crust.
+    4. Cover with the frozen vegetables.
+    5. Tear the biscuit dough into pieces and scatter them over the top. Cover with
+       cheese.
+    6. Bake for 30 minutes or until the biscuits are cooked and the cheese has brown
+       spots.
+    7. Cut into wedges like a pie.
+---
+It has a crust, a filling, and a top, so it's a pie.  The crust just happens to
+be spaghetti.
+
+![Before cutting](https://lh3.googleusercontent.com/pw/AP1GczNSPBS4gEEsy18ylEGGW7frRo5gSqdntVl3zB7RIwlZaqOESbaj9L_w5v2Y3RUrdruI1GTxFlWthE7jhNR6BJ5H0hhvfuwntVSJXYTEyX5Rg5a5srJgrKrmKiKmnbGU3ZJrCVNDmvY3pEWJw173L8uPAQenhVAaX6p3BMbQZL-ftMeko80GpAz1bK9o6Am0316pQwcoSnJhhK-IdepNi84VCKKamluQ-RMXF0XwWgFZPSLYZbkSb5axkLXMvlikqyAeaKTS1WpZ09d-lNJB0UzZDFDlgIinRdlp2EIvop75fapePqXqdP6BUd1n_iFZzK12XQ68Oi1-P0vyXsvXg53P-X8pVOC4pnNPrYI6qqik1vJedDv1KPmpgfVS30AWfVM8YI6b4NbfltIUfO6GMfgVIgfW_Hq5f11VflXXm8NJlqCh3qKYfEfoog3fOhpe3QUbeBR9LrvXxLzGG_3497zQIo1debHisKuGfAN9QLMyPMZ429QLGrGZyuj1Fu0aE1VGmMYF8CjGMJHyct6kTPaBmVgJTsF_dItk8d9C2_fQHKuB-86cFFefGSWm2p9d-UiAeEodXxL8pegsQ_s1sTbDn6GynHalRbSzuapiu7ui8i2B8DJKbz9OcLfxZtmMe2WYQEPIogq-lMSzXkmaGSpNxq3D-L5r21xPxZbSjudlZj-3mr4hi9SchPtbYlfuajyZQLv7uAWD245-YamPxpNI7M4b0uzGWCo130DkNuiJJ843dY7455K4wZXbqTmk4y6OsP0gS4BsNIFfk0-XMCjGka8R5BfpENenLu-Um7hdoXClnrShsuFgRu8gxOXjSxZISKDyH9HDwfuYK_7Is4zl1VJVpBxKHjygc_rRZj-Aa1LvciCaVHVNxiAiNcybi1jDcFaCqNZ2Nt98TqMXlRBl53C4FqIFEucwbp1UsUHO8ipYmLvDC_OJr9D6zIen1I57Fz-m5mu148sxqq4fQDssbASwjrioosFmrChjvAdSLy5dODHLohle23mkZey0IWoQb8QFqDcyfqhRRQ=w2400)
+
+And it has vegetables, so it's healthy.
+
+![Leftovers](https://lh3.googleusercontent.com/pw/AP1GczMFYRESDoQ5DmADOjVrouRo7fSewdoSA9TbampT03RKmdP75pxmkedfnKVjnTeLlJe5_efQddR7BmLvHqfha9d290aYgx-qV_p1vAy9ou8zNSa9j94KdOjyB_0fYhDrZ-cU1prkzvtkRjd0TnelAMYZ-to_34G4vKdvX5EgdrnpqMHU1Wp5-AuTfVTGkgRKj0FoH2WAUjVJlKVxHhYyf7FChfxFjLn-Z1h4ZusfwVF9cbB4Irz7GqWerp_K_xXXZqX-UeOTPFGG5ROFNrb0UP7AqS6Rm0pHHrfTSfL_WzjwOXMZfXJXjOyLPP9WdqZpC8l8mITe0wcVb3snxvUKT_Z_cr6ndz9S34YajWhx7cuCJzojEFsNk5lwwXDSGZwXItd-KZEwRTXp3PEpMNjuWWY7B4iJYvOLUKNDPS2j6YJkPnk2MPcCmidGAz_YV1hW_JzduFN8aJ5tTRK_Yn0me_zrGGTiwibTE-h4laTpNghBMz4lXmNJ8EYYd0FV5OI1lRXYOqAm4PTCYFw_rpWUFvIahlSCBfOLvvrxg0ZZAK6imfvACdgqDu0c3h6Q0l1ejz8RZyiLTEgd8AxDh7ibXKFeawcbAU2Fkf7LHDrAuAlSjlbWDcHgXST0tPdREUHWnq0M-yf-nkPTezL_3SkMl2c7AWQaBHFJbkSBi91LYybRwVz31dGWV5lLu2UVpFfoY2qA5JTxbzrBCD5To1PiXjW8NyytZLYmf-3ciHoy_Ja7522L0P7xO68JlZZOisX5ELoQIVW_rreI65gmnpVA0OtfsWpEOhv-g9SA1TltRBZ3DzDPPdPeUWwrDHq6XqO91kNVRaRqO3ZEQDCIAskVh5YVF3DitSsNUhoCVV-YLsWjnBBakMmHA7GKi64w8NAZYV9Q2EIwijWNFB7yAL2Yc-qpFc-aVIewMkouI9cMIfQCprqOuanXQJmVdaTzIvtEGn31UQ-_oQkprqbYVzYJsMTb375-fgx-xYrayRYDc0ddJhxITgokzdu9C0DEmEWvn_wZzqUF6MlKjiyhMA=w2400)

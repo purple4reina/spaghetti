@@ -1,0 +1,37 @@
+---
+date: 2021-01-20
+title: Spaghetti Kugel
+categories:
+  - Casseroles
+image: https://lh3.googleusercontent.com/pw/AP1GczNr4gpvwgMGqJ_Vj5GPI2nJGvIZUE5Bule_byhNTvOq2JvZ6h8zhtm9k6OQ94VKnSJdJ0YTXgb9LfCY6d8ejMqM3DVyiIlcTxrrs4A2MYgypQMr6zL8QMKUhJUu-q6h461O1DL0GklZnLRjYPgkxIt4k_uUX7ZwxIOW-b6hrE6c3TxSHSACPsatKcUWLcdGGtljDbIgSLRbuNFYMKY5mptygepi-O-U_CtWjBR07npV1GEaTFL2BpIdVnhfu0QM7IXFyR-FtUqkB7UJb1i7797clmCx9GgNDRoVNNdZUxbeJlVH7q04RpCoRt8o20RD9POdOmv3E0uR3K_iUL6uHx3dVr7wDES40Wb8RlRlkjG2KrBcOeCYOWE4dDZGDJnI4PuYCxngn5v8YJpNmzV5RKAZQZP9lkq1w8As36aTssPR_ZmkoVH_vSI8uZSBBA40rdAy8bLj5VGDNQLSSHL7_U-7hAlQtamQ7qZYRtVJAYNLfX3TbBYed1ZVU2O6SRJW9KiQAnFghBI71lqSo0XjnCmv2Mw1RPkCpLnQUoMbvqjqtPAyegy9FkXRmiiwevS7n1A1zte_-2aoXse4YNVe1EF5DFePP2AsYZH5FCx78ORc9YQNzF92qsE3uSpLRLlN_PlI9E3W0IiLn7haqWNIdKFgWT24SfyKT0llo61hVF6RlLzs89hweAWchZx3nXNcZdT4PV6wAyQegk4Uxu3v27tjcREKGrM0YJvjeQIJ4oACFQ4DQOxbz1xzezlRojq3wSCYOW3CUui_fCfYfDl6U88LYO1dF0S6g9CxHBfeEbAelJyYaW4WD-Jv6U3vgi5ogaSlNMOwTfAcv-_t_2P1AlvepeJYw9M_zgqZnq4fCVrqocxLFGY7za-y3Ar_HnnLDqr_QyoQE6ud5AkOL1wdUreZaxJfxO213fGIB50AAmIP9H1jE-tK1q9wiEfu2SAMrGRZE3wi8YeJ3XUrbxfpmSL3rV6-WYxC633RGEll9B3VYK6B5KS0DU6aP4QhCVSGsK99JulININikc-ksQ=w2400
+recipe:
+  servings: 1 large casserole
+  prep: 15 minutes
+  cook: 1 hour
+  ingredients_markdown: |-
+    * 2 big handfuls spaghetti
+    * 4 eggs
+    * 1 tub cottage cheese
+    * 1 tub sour cream
+    * 1/2 cup sugar
+    * 1 handful raisins
+    * Butter
+    * Lots of cinnamon
+  directions_markdown: |-
+    1. Pre heat oven to 350°F and butter a casserole dish.
+    2. Boil water and cook spaghetti as directed. Drain.
+    3. In a big bowl, mix the eggs, cottage cheese, sour cream, sugar, and raisins.
+       Stir in the spaghetti.
+    4. Pour it all into the dish and cover with cinnamon. When you think you have
+       enough cinnamon, keep going.
+    5. Bake for an hour or until the top is brown and the middle doesn't jiggle.
+    6. Let it cool a little, then cut into squares. The spaghetti will resist.
+---
+Kugel is a Jewish noodle casserole.  It is traditionally made with egg noodles.
+I did not have 20 pounds of egg noodles.
+
+![Fresh from the oven](https://lh3.googleusercontent.com/pw/AP1GczOwrNX06M7d9hFZuYOwd7VJjzfFRhQuiS8Yew3bQ2nqjtTuRlFD26cW_Qs-0Z3X8KlBjKKXZ9vr80etOqv-9vp3zXSqjRs0D1Vh6qh7INGebXb2MSVAeA79O9v9h19yS7hdG-9T_jlZNi_ryldCLIgXuIkk8gHEVN69baepBVqA1WwndezotmYa01TEPmZqfiPCuXFqqX1npeubbj8UYj2gdzUayckwa8Lors10RPryV9KgVZrC4thVQEWBPNvewCIy8zXa9vLQZFeKeKbjxo6-oBEYlaACNX4h2ibw6-24-a5GpG5UhHhT2Rqjq__IeSnZ7rCUTOA_roXAhQKndh5Jtivz2P3STaRgAWRPXmSMSMCkRCYa6w_GugdO1RawXpvCozgqRs0cFCbYNCzx6Q6pGimJj1V-imtV6JHyI5Git5msupTeOjpbozmDlD5Epo52lCbvTzw_YPs5PVw7p4ftQNHBj-NHkM2pota2D5ApE4Ngi2GG0Zc4GpsUkL1gsKl80CX03UTH3iVE7W0hxJpszOJjNu77BpjtHLWIBf4y2B4DkCBBb9grSARbFOxazU-SE4qPaPLhCq7XBQx82UO3eByRCFw3bsGAtVTDhwcgkUWD7hu-QJoUQrhUGrRH34yNpa699EjM-QccZg3xPBL9ikEf8vfkHH3Hx8LNwjPYSa4d_V1LBAlMKhBIuPJzrZ98MqNCzjK0esvpzp47IGHr3M4TgzRBXtp_Hr5IkwdoMpwvFYEM1op__ofypmQL1yI0PXi4e7tIfpFjVllWVsPPW7Ob45ktx3b227QbBic6ls5mXZ2SCc5UJ_ewteYOEbJBaG9eusp1c6PFTmSI4ikrr-B2KaOJ3KVHEGpmKaIpFCfY2XaUyxl1kgfgc6aOtnUUXA1cwr3mxt2qtAGyxKfwTG6ws_mu8tbHy5FLiiUVW-orTQC0xxQWIywLG4xAyKfsknnhHuyxD5f-MLOh-EIVHVIcBz88puMHIf91BN4V8nkHj_svX03_eWmPb1y7KOKniWe0lTrtCsfTvQ=w2400)
+
+The trouble with using spaghetti is that it doesn't know where the slice ends.
+
+![Missing corner](https://lh3.googleusercontent.com/pw/AP1GczODS5UE_ChmS2OOfEoX-KxenKynWRKzTBxyuCEZzCw_SV1efMF2L0b6vU1gmBeUUz06NEbs_SdIsuqvaLT-Jq4BUjbgXTsRA4EGIpzlaEKtse4FBOg6ujnOoiMS2zdCwYzqH88DidkiMfuyrrKwXE68Bq-6ysL727IcDI6vA0PSICjTTv3WvrPw1dLmvL3q_Y4uuZ5P4sG1YkhkcwTx3hWqKtRP5b04-pQslCRcXF-At5oo64pYHVVgx6kIWQKIl3JXVMa9KA5GkK_w--03XEsoPDn6HOsGh6IE30B_X8UDZwgg_qktBVLt6ztfKpHG9zQgXERgtFSxo11PHHZa2n2SZ3ls0841yV04ciIiVID5Xxu4jIbIVvqvrdoVk64n2OxvoUkJca0qLD3j9wnG4ixl9miVbflYHwWmqr0fL8uZVbILDFmdQtUv1YzN47TFb5qFYtkkyNnAuAQzE0D9OPTlv-3P7TPG1BgPRKr-cRo_YgbhO2QGnQOZniWnZQrFFJIHLapWph79VEPLTAsjkHdvOmWHu160052-71vCrTsxQ0WavhLX0AYyy5bG9-3Q5ypsGMsCtRfLnxTuC2l5UmzUFCZ88rbS6DawuIg3fmq8mz9OuUWJJs0gUCNWTr6jRxDnXIyIGxfSsq7dSX8M2_MmenrPxbAZCYa4C1rIDBYkcBhF_KG1Isd6smiCnUFOjioy9ERkUP4wS77djOg1Vs8LANfJfWdBVCu57sAW6CYjjtYANhSR1ThFxEDrZ84Mx9dwj9o5M-4ImqyRIUtWcHYSK4REBFVCwfesD7ot6RAxV0iVTrNpHisBNsEU_TJgQEwbxuRL2xwZ9NjM14OIXE42Qgiovp2KtsZ32N0j790xPI9NtiDNpNHanFj3HFv0vkm3QWOJ5oefnQ0MY8wGJUvH7lmyjaRW_3xv4AmrMrTKvDKyn6abKsKz9eJVMN9dSkSe_qpZZ9Lxoe47n-2fXbJu-E4AF_GtrEZKMXbTbJGvL_6OYHsm7hwRaU1ho9iBucALXaijJJN45qsnEA=w2400)
